@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TalendMetadata:DatabaseConnection xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmi:id="_OP8w4ImFEfGbrowcJ_6Vyw" name="Local_DB" id="_JecmMImEEfGbrowcJ_6Vyw" label="Local_DB" DatabaseType="PostgreSQL" DriverClass="org.postgresql.Driver" URL="jdbc:postgresql://localhost:5432/postgres?" dbVersionString="V9_X" Port="5432" Username="postgres" Password="enc:system.encryption.key.v1:rnV99VddIg2WG03A0SPz5QXsc5swYT7WBBGL4JXePtIn2qBHI1L4" ServerName="localhost" DatasourceName="" FileFieldName="" SID="postgres" SqlSynthax="" StringQuote="" NullChar="" DbmsId="postgres_id" ProductId="POSTGRESQL" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="" supportNLS="false">
+  <taggedValue xmi:id="_OQaD4ImFEfGbrowcJ_6Vyw" tag="Is Conn Need Reload" value="false"/>
+  <taggedValue xmi:id="_OTFkcImFEfGbrowcJ_6Vyw" tag="package filter" value=""/>
+  <taggedValue xmi:id="_OTOHUImFEfGbrowcJ_6Vyw" tag="Status" value=""/>
+  <taggedValue xmi:id="_OTOHUYmFEfGbrowcJ_6Vyw" tag="Version" value="0.1"/>
+  <taggedValue xmi:id="_OTOHUomFEfGbrowcJ_6Vyw" tag="Purpose" value=""/>
+  <taggedValue xmi:id="_OTOHU4mFEfGbrowcJ_6Vyw" tag="Description" value=""/>
+  <taggedValue xmi:id="_OTOHVImFEfGbrowcJ_6Vyw" tag="Author" value=""/>
+  <taggedValue xmi:id="_OTOHVYmFEfGbrowcJ_6Vyw" tag="otherParameter"/>
+  <parameters xmi:id="_OQaD4YmFEfGbrowcJ_6Vyw" key="CONN_PARA_KEY_USERNAME" value="postgres"/>
+</TalendMetadata:DatabaseConnection>
