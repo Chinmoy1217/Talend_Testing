@@ -1,0 +1,66 @@
+{
+  "openapi" : "3.0.1",
+  "info" : {
+    "title" : "Articles API",
+    "description" : "No description",
+    "version" : "1.0.0"
+  },
+  "paths" : {
+    "/articles" : {
+      "get" : {
+        "summary" : "articles",
+        "description" : "all articles",
+        "responses" : {
+          "200" : {
+            "description" : "Status 200",
+            "content" : {
+              "application/json" : {
+                "schema" : {
+                  "type" : "array",
+                  "items" : {
+                    "type" : "object",
+                    "properties" : {
+                      "id" : {
+                        "type" : "string"
+                      },
+                      "url" : {
+                        "type" : "string"
+                      },
+                      "publishDate" : {
+                        "type" : "string"
+                      },
+                      "publishTime" : {
+                        "type" : "string"
+                      },
+                      "sentiment" : {
+                        "type" : "string"
+                      },
+                      "sourceUri" : {
+                        "type" : "string"
+                      },
+                      "sourceTitle" : {
+                        "type" : "string"
+                      },
+                      "language" : {
+                        "type" : "string"
+                      },
+                      "title" : {
+                        "type" : "string"
+                      },
+                      "body" : {
+                        "type" : "string"
+                      }
+                    },
+                    "additionalProperties" : false
+                  },
+                  "uniqueItems" : false
+                },
+                "example" : "[\n  {\n    \"id\": \"9189883220\",\n    \"url\": \"https://www.maritimeprofessional.com/news/port-antwerp-bruges-reports-weak-418383\",\n    \"publishDate\": \"2026-04-24\",\n    \"publishTime\": \"00:38:55\",\n    \"sentiment\": \"-0.2313725490196078\",\n    \"sourceUri\": \"maritimeprofessional.com\",\n    \"sourceTitle\": \"Maritime Logistics Professional\",\n    \"language\": \"eng\",\n    \"title\": \"Port of Antwerp-Bruges Reports Weak Start to the Year\",\n    \"body\": \"In the first quarter of 2026, Port of Antwerp‑Bruges handled 65.5 million tons of maritime cargo, a decrease of 3.2% compared to the same period last year. After a weak start in January and February, throughput recovered in March. General cargo (-4.4%) - in particular containers and conventional ...\"\n  },\n  {\n    \"id\": \"9189121367\",\n    \"url\": \"https://theloadstar.com/now-antwerp-bruges-reports-reduced-q1-container-throughput/\",\n    \"publishDate\": \"2026-04-23\",\n    \"publishTime\": \"12:33:54\",\n    \"sentiment\": \"-0.1607843137254902\",\n    \"sourceUri\": \"theloadstar.com\",\n    \"sourceTitle\": \"The Loadstar\",\n    \"language\": \"eng\",\n    \"title\": \"Now Antwerp-Bruges reports reduced Q1 container throughput - The Loadstar\",\n    \"body\": \"North Europe's largest container hub ports are losing market share, the first-quarter throughput figures released today by Antwerp-Bruges indicate. The port authority reported Q1 container throughput of 3.4m teu, a 2.6% decline on the first quarter of last year, as bad weather interrupted shipping, ...\"\n  },\n  {\n    \"id\": \"b-9189041300\",\n    \"url\": \"https://container-news.com/rotterdam-first-quarter-throughput-broadly-stable/\",\n    \"publishDate\": \"2026-04-23\",\n    \"publishTime\": \"11:35:03\",\n    \"sentiment\": \"-0.1450980392156863\",\n    \"sourceUri\": \"container-news.com\",\n    \"sourceTitle\": \"Container News\",\n    \"language\": \"eng\",\n    \"title\": \"Rotterdam first quarter throughput broadly stable - Container News\",\n    \"body\": \"The Port of Rotterdam handled 103.0 million tonnes in the first quarter of 2026, a marginal decline of 0.7% compared with 103.7 million tonnes in the same period of 2025. The slight contraction was driven by reductions in agribulk, coal, other liquid bulk and breakbulk, while iron ore and scrap ...\"\n  }\n]"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
